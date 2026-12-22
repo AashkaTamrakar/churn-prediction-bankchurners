@@ -193,11 +193,14 @@ The Google Drive mounting cell at the beginning is only needed if the dataset is
 .
 ├── README.md
 ├── requirements.txt
-├── notebooks/
-│   └── churn_prediction.ipynb
-├── figures/
-└── data/
-    └── README.md
+├── customer_churn_prediction.ipynb
+└── figures/
+    ├── 01_churn_rate_by_category.png
+    ├── 02_churn_rate_by_numeric_features.png
+    ├── 02b_churn_rate_by_count_features.png
+    ├── 03_correlation_matrix.png
+    ├── 04_precision_recall_curve.png
+    └── 05_permutation_importance.png
 ```
 
 ## Author
